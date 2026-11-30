@@ -1,0 +1,10 @@
+{
+  "device_brands": [
+    "Amazon",
+    "Nintendo"
+  ],
+  "device_names": [
+    "Paperwhite",
+    "DS Lite"
+  ]
+}

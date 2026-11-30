@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+    <!-- Content on the right side-->
+    <!-- Favorite Devices -->
+    <div class="devices">
+        {% for i in range(0, len) %}
+        <div class="device">
+            <p>{{device_brands[i]}} </p>
+            <p>{{device_names[i]}}</p>
+        </div>
+        {% endfor %}
+    </div>
+{% endblock %}

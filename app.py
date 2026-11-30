@@ -18,6 +18,13 @@ def index():
 def image(path):
     return send_file("img/" + path, mimetype='image/png')
 
+@app.route('/devices')
+def favDevices():
+    with open("devicelist.txt") as d:
+            Json = d.read()
+            data = json.loads(Json)
+    return render_template("devices.html", device_names=data["device_names"], device_brands=data["device_brands"], len=len(data["device_names"]))
+
 @app.route('/Games')
 def gamespage():
     folder = "games"

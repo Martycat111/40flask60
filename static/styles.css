@@ -30,6 +30,7 @@ header {
     margin-left: 3vw;
 
     display: flex;
+    justify-content: center;
     gap: 1vw;
 }
 nav {
@@ -42,10 +43,13 @@ nav a img{
 }
 .right {
     display: flex;
+    justify-content: center;
+
+    width: fill;
+
     gap: 2vw;
     padding: 3vw;
     padding-top: 2vw;
-    width: 71vw;
 }
 
 /* index.html */
@@ -59,10 +63,16 @@ nav a img{
 
 .fav-devices {
     height: fit-content;
+    display: grid;
+    justify-content: center;
+    justify-items: center;
 }
 .fav-devices button {
-    width: fill;
-    font-size: 1vw;
+    width: 100%;
+    font-size: 1.4vw;
+    background-color: #7EE8FA;
+    border: solid gray;
+    border-radius: 0.5vw;
 }
 
 .item-stack {
@@ -129,4 +139,31 @@ nav a img{
     margin-top: 1vh;
     
     justify-self: center;
+}
+
+/* devices.html */
+.devices {
+    justify-self: center;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10vh;
+
+    text-align: center;
+}
+.device {
+    background-color: #8ae3f9;
+
+
+    border: solid #5d98a7;
+    border-width: 0.4vw;
+    border-radius: 0.8vw;
+    
+    height: 70vh;
+    width: 60vw;
+}
+.device p {
+    color: grey;
+    font-weight: 900;
 }
