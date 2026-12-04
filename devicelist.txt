@@ -6,5 +6,13 @@
   "device_names": [
     "Paperwhite",
     "DS Lite"
+  ],
+  "device_years": [
+    2013,
+    2006
+  ],
+  "device_images": [
+    "",
+    "/img/devices/Nintendo-DS-Lite-Black.png"
   ]
 }

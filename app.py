@@ -23,7 +23,12 @@ def favDevices():
     with open("devicelist.txt") as d:
             Json = d.read()
             data = json.loads(Json)
-    return render_template("devices.html", device_names=data["device_names"], device_brands=data["device_brands"], len=len(data["device_names"]))
+    return render_template("devices.html", 
+                           device_names=data["device_names"], 
+                           device_brands=data["device_brands"],
+                           device_years=data["device_years"],
+                           device_images=data["device_images"],
+                           len=len(data["device_names"]))
 
 @app.route('/Games')
 def gamespage():

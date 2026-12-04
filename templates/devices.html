@@ -4,10 +4,21 @@
     <!-- Content on the right side-->
     <!-- Favorite Devices -->
     <div class="devices">
+        <div class="about-device device-colours">
+            <p>
+                Here
+            </p>
+        </div>
         {% for i in range(0, len) %}
-        <div class="device">
-            <p>{{device_brands[i]}} </p>
-            <p>{{device_names[i]}}</p>
+        <div class="device device-colours">
+            <div class="device-left">
+                <img src="{{ device_images[i] }}">
+            </div>
+            <div class="device-right">
+                <p>{{device_brands[i]}} </p>
+                <p>{{device_names[i]}}</p>
+                <p>{{device_years[i]}}</p>
+            </div>
         </div>
         {% endfor %}
     </div>
