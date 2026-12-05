@@ -12,7 +12,7 @@ def not_found(e):
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    return render_template("index.html", style="styles.css")
 
 @app.route('/img/<path:path>')
 def image(path):
@@ -20,14 +20,17 @@ def image(path):
 
 @app.route('/devices')
 def favDevices():
-    with open("devicelist.txt") as d:
+    with open("devicelist.json") as d:
             Json = d.read()
             data = json.loads(Json)
-    return render_template("devices.html", 
+    return render_template("devices.html",
+                           style="devices.css",
                            device_names=data["device_names"], 
                            device_brands=data["device_brands"],
                            device_years=data["device_years"],
                            device_images=data["device_images"],
+                           device_reviews=data["device_reviews"],
+                           device_links=data["device_links"],
                            len=len(data["device_names"]))
 
 @app.route('/Games')

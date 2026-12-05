@@ -4,9 +4,9 @@
     <!-- Content on the right side-->
     <!-- Favorite Devices -->
     <div class="devices">
-        <div class="about-device device-colours">
+        <div class="about-devices device-colours">
             <p>
-                Here
+                Here are some single purpose devices I have collected.
             </p>
         </div>
         {% for i in range(0, len) %}
@@ -15,9 +15,19 @@
                 <img src="{{ device_images[i] }}">
             </div>
             <div class="device-right">
-                <p>{{device_brands[i]}} </p>
-                <p>{{device_names[i]}}</p>
-                <p>{{device_years[i]}}</p>
+                <div class="top">
+                <p class="brand">{{device_brands[i]}} </p>
+                <p class="year">{{device_years[i]}}</p>
+                </div>
+                <p class="name">{{device_names[i]}}</p>
+                <p class="review">{{device_reviews[i]}}</p>
+                {% if device_links[i] != None: %}
+                    <a href="{{ device_links[i] }}">
+                        <button class="buybutton">
+                            <p>Buy</p>
+                        </button>
+                    </a>
+                {% endif %}
             </div>
         </div>
         {% endfor %}

@@ -1,0 +1,85 @@
+/* devices.html */
+.devices {
+    justify-self: center;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10vh;
+
+    text-align: center;
+}
+
+.about-devices p {
+    color: black;
+}
+
+.device-colours {
+    background-color: #8ae3f9;
+
+
+    border: solid #5d98a7;
+    border-width: 0.4vw;
+    border-radius: 0.8vw;
+}
+.device {
+    height: 50vh;
+    width: 60vw;
+
+    display: flex;
+    padding: 0.5vw;
+}
+.device img {
+    height: 100%;
+}
+.device-right {
+    padding: 2vw;
+    width: 100%;
+
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 4fr;
+}
+.device-right p {
+    display: inline-block;
+    margin: 0;
+    margin-top: 1vh;
+    text-align: center;
+}
+.device-left {
+    width: 50%;
+}
+
+.top {
+    justify-self: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.brand {
+    color: #919191;
+}
+.year {
+    color: #666666;
+}
+.name {
+    color: black;
+    font-weight: 900;
+}
+.review {
+    color: black;
+}
+
+.buybutton {
+    background-color: #68cae2;
+    width: 7vw;
+    border: solid black;
+    border-radius: 0.4vw;
+}
+.buybutton p{
+    color: black;
+    margin: 0;
+    font-size: 1.4vw;
+}

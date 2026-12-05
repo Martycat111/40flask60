@@ -1,0 +1,32 @@
+{
+  "device_brands": [
+    "Amazon",
+    "Nintendo",
+    ""
+  ],
+  "device_names": [
+    "Kindle Paperwhite",
+    "DS Lite",
+    "R36s"
+  ],
+  "device_years": [
+    2013,
+    2006,
+    2023
+  ],
+  "device_images": [
+    "/img/devices/Amazon-Kindle-Paperwhite-2013.png",
+    "/img/devices/Nintendo-DS-Lite-Black.png",
+    "/img/devices/R36s.png"
+  ],
+  "device_reviews": [
+    "My one is a bit scratched up but you can load your own pdfs and epubs without paying anything on stock firmware.",
+    "I've never had an original DS, and I never will. I like this one.",
+    "Still in shipping, but I bought a 2gb model from alibaba with wifi presoldered."
+  ],
+  "device_links": [
+    null,
+    null,
+    "https://www.alibaba.com/x/B2lJ9q?ck=pdp"
+  ]
+}
