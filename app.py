@@ -33,6 +33,21 @@ def favDevices():
                            device_links=data["device_links"],
                            len=len(data["device_names"]))
 
+
+@app.route('/rummage')
+def rummageDevices():
+    with open("devicelist.json") as d:
+            Json = d.read()
+            data = json.loads(Json)
+    return render_template("rummage.html",
+                           style="rummage.css",
+                           device_names=data["device_names"], 
+                           device_brands=data["device_brands"],
+                           device_years=data["device_years"],
+                           device_images=data["device_images"],
+                           device_reviews=data["device_reviews"],
+                           len=len(data["device_names"]))
+
 @app.route('/Games')
 def gamespage():
     folder = "games"

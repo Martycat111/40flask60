@@ -89,15 +89,19 @@ nav a img{
     height: fit-content;
 }
 
-.ram {
+.ramdrag {
+    position: relative;
+    left: 10vw;
+    top: 30vh;
+}
+
+/*.ram {
     height: fit-content;
     position: relative;
-}
+}*/
 
 .ram img {
     position: absolute;
-    right: -3.5vw;
-    bottom: -3.5vh;
     width: 7vw;
 }
 

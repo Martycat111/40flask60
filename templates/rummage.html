@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+{% for i in range(len)%}
+    <div class="draggable">
+        <img style="width: 10vw;" src="{{ device_images[i] }}">
+    </div>
+{% endfor %}
+{% endblock %}

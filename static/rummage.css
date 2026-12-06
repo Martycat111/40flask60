@@ -1,0 +1,4 @@
+/* rummage.html */
+.draggable {
+    left: random(0px, 300px);
+}

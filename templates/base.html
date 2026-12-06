@@ -4,11 +4,24 @@
     <title>409060</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename=style) }}">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <style>
+    #draggable { width: 150px; height: 150px; padding: 0.5em; }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+    <script>
+      $( function() {
+        $( ".draggable" ).draggable();
+      } );
+    </script>
   </head>
   <body>
     <header class="border bg">
         <p>Header</p>
     </header>
+ 
     <div class="content">
         <div class="right">
             {% block content %}{% endblock %}
