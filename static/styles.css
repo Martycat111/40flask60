@@ -95,10 +95,9 @@ nav a img{
     top: 30vh;
 }
 
-/*.ram {
-    height: fit-content;
-    position: relative;
-}*/
+.ram h1 {
+    font-size: 1.9vw;
+}
 
 .ram img {
     position: absolute;

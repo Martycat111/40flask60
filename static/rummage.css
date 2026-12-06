@@ -1,4 +1,7 @@
 /* rummage.html */
 .draggable {
-    left: random(0px, 300px);
+    left: random(0, 300);
+}
+img {
+    width: 16vw;
 }
