@@ -46,6 +46,9 @@
 
     <div class="box bg border">
         <h1>Cool 88x31</h1>
-        <iframe src="https://incr.fen.cx/badge?key=fen" title="increment badge" width="88px" height="31px"></iframe>
+        <iframe src="https://incr.fen.cx/badge?key=409060" title="increment badge" width="88px" height="31px"></iframe>
+        {% for i in range(buttons_len) %}
+            <img src="{{ buttons[i] }}" style="width: 88px; height: 31px;">
+        {% endfor %}
     </div>
 {% endblock %}

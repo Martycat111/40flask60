@@ -12,7 +12,12 @@ def not_found(e):
 
 @app.route("/")
 def index():
-    return render_template("index.html", style="styles.css")
+    folder = "img/button"
+    buttons = [ f.path for f in os.scandir(folder) if f.is_file() ]
+    return render_template("index.html", 
+                           style="styles.css",
+                           buttons=buttons,
+                           buttons_len=len(buttons))
 
 @app.route('/img/<path:path>')
 def image(path):
